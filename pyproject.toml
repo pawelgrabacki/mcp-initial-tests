@@ -1,0 +1,13 @@
+[project]
+name = "mcp-initial-tests"
+version = "0.1.0"
+description = "A coloured window controlled through an MCP server"
+requires-python = ">=3.12"
+dependencies = [
+    "mcp>=2.4.1",
+]
+
+[tool.uv]
+# uv's own Python builds include tkinter; the system one may not.
+python-preference = "only-managed"
+link-mode = "copy"
