@@ -1,5 +1,7 @@
 # mcp-initial-tests
 
+
+![02.png](docs/02.png)
 A window with a coloured background that Claude can change through MCP.
 
     Claude Code <--stdin/stdout--> mcp_server.py <--port 8765--> app.py (window)
